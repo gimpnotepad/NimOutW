@@ -1,0 +1,6 @@
+version = "release"
+author = "gimpnotepad"
+description = "WriteConsoleW for nim"
+license = "BSD-3-Clause"
+srcDir = "src"
+requires "nim >= 2.0.0"
