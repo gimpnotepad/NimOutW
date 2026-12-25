@@ -7,3 +7,5 @@ You can use this non-formal (no atribution) by the way
 Unzip the main branch, then run ```nimble install```
 
 and done!
+
+OR use method ```nimble install https://github.com/gimpnotepad/NimOutW```
