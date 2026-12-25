@@ -1,4 +1,4 @@
-version = "release"
+version = "0.0.0"
 author = "gimpnotepad"
 description = "WriteConsoleW for nim"
 license = "BSD-3-Clause"
